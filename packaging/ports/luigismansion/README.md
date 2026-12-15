@@ -1,7 +1,7 @@
 # Luigi's Mansion
 
 A native port of Luigi's Mansion for Linux AArch64 handhelds. The package holds no game code:
-the first launch translates the game's code from your own disc with gc-recomp and
+the first launch translates the game's code from your own disc with gekko-recomp and
 keeps the result in `luigismansion/cache`.
 
 ## Installation
@@ -47,6 +47,6 @@ PortMaster's exit chord (usually Select + Start) quits and saves the memory card
 ## Thanks
 
 - Function list: [Yasiki](https://github.com/Moddimation/Yasiki), the Luigi's Mansion decompilation (CC0).
-- Translation: [gc-recomp](https://github.com/Producdevity/gc-recomp) (GPL-3.0). Rendering: [Starlet](https://github.com/Producdevity/starlet) (GPL-3.0). RVZ decompression: zstd (BSD).
+- Translation: [gekko-recomp](https://github.com/Producdevity/gekko-recomp) (GPL-3.0). Rendering: [Starlet](https://github.com/Producdevity/starlet) (GPL-3.0). RVZ decompression: zstd (BSD).
 
 This is an unofficial fan project, not affiliated with Nintendo.

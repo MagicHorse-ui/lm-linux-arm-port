@@ -12,7 +12,7 @@ request and ask; that is a good way to start.
 ## What belongs here
 
 This repository holds the Luigi's Mansion port: its per-game configuration, build and
-packaging. Recompiler and runtime changes belong in [gc-recomp](https://github.com/Producdevity/gc-recomp); console and SDK behaviour that
+packaging. Recompiler and runtime changes belong in [gekko-recomp](https://github.com/Producdevity/gekko-recomp); console and SDK behaviour that
 other ports share belongs in [Starlet](https://github.com/Producdevity/starlet).
 
 ## Pull requests
@@ -27,7 +27,7 @@ other ports share belongs in [Starlet](https://github.com/Producdevity/starlet).
 
 ## Testing
 
-- Build the port as the README describes. Changes to the recompiler or runtime go to gc-recomp
+- Build the port as the README describes. Changes to the recompiler or runtime go to gekko-recomp
   with its tests.
 - Test on a handheld through its frontend and the PortMaster launcher, and name the device,
   firmware and GPU driver (for example Mali r20p0 or Panfrost).

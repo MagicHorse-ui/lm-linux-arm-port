@@ -6,15 +6,15 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_compile_options("-fmacro-prefix-map=${CMAKE_SOURCE_DIR}/=")
 
 # luigi: the shipped binary. It holds no code from the game: at first launch it translates
-# the executable on the player's disc (gc-recomp's AArch64 backend) into the cache folder.
+# the executable on the player's disc (gekko-recomp's AArch64 backend) into the cache folder.
 # luigi-c (with LM_DISC): the same game compiled from a disc image at build time through
-# gc-recomp's C path, the reference for differential testing.
+# gekko-recomp's C path, the reference for differential testing.
 set(LM_DISC "" CACHE FILEPATH "Luigi's Mansion (USA) disc image (ISO) for luigi-c")
 # Function boundaries from the Yasiki decompilation (CC0), commit 00b26266.
 set(LM_SYMBOLS "${CMAKE_CURRENT_SOURCE_DIR}/config/GLME01.symbols.txt" CACHE FILEPATH "GLME01 function list (dtk symbols.txt)")
-# gc-recomp is a submodule (git clone --recurse-submodules); point GC_RECOMP_DIR at another
-# checkout to build against local gc-recomp work.
-set(GC_RECOMP_DIR "${CMAKE_CURRENT_SOURCE_DIR}/third_party/gc-recomp" CACHE PATH "gc-recomp checkout")
+# gekko-recomp is a submodule (git clone --recurse-submodules); point GC_RECOMP_DIR at another
+# checkout to build against local gekko-recomp work.
+set(GC_RECOMP_DIR "${CMAKE_CURRENT_SOURCE_DIR}/third_party/gc-recomp" CACHE PATH "gekko-recomp checkout")
 set(GC_RECOMPILER "" CACHE FILEPATH "Host gcrecomp for cross builds")
 
 if(GC_RECOMPILER)
@@ -25,13 +25,13 @@ set(GC_FRONTEND ON CACHE BOOL "" FORCE)
 set(GC_BACKEND ON CACHE BOOL "" FORCE)
 set(STARLET_GLES ON CACHE BOOL "" FORCE)
 if(NOT EXISTS "${GC_RECOMP_DIR}/CMakeLists.txt")
-    message(FATAL_ERROR "gc-recomp not found in ${GC_RECOMP_DIR}; run git submodule update --init --recursive")
+    message(FATAL_ERROR "gekko-recomp not found in ${GC_RECOMP_DIR}; run git submodule update --init --recursive")
 endif()
 add_subdirectory("${GC_RECOMP_DIR}" gc-recomp)
 
 add_executable(luigi src/main.cpp)
 target_link_libraries(luigi PRIVATE gcrt_frontend)
-# The Game Boy Horror map on a second screen, through gc-recomp's overlay.
+# The Game Boy Horror map on a second screen, through gekko-recomp's overlay.
 if(TARGET spo::static)
     add_library(lm_second_screen STATIC src/second_screen/guide_map.cpp src/second_screen/screen.cpp)
     target_include_directories(lm_second_screen PUBLIC src)

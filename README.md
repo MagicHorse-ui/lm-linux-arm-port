@@ -2,7 +2,7 @@
 
 Luigi's Mansion running natively on Linux ARM handhelds through
 [PortMaster](https://portmaster.games). No emulator: on first launch
-[gc-recomp](https://github.com/Producdevity/gc-recomp) translates the game's
+[gekko-recomp](https://github.com/Producdevity/gekko-recomp) translates the game's
 PowerPC code from your own disc into native AArch64 code and keeps it on the
 device. [Starlet](https://github.com/Producdevity/starlet) draws the game and
 reads the disc.
@@ -64,7 +64,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-GPL-3.0, see [LICENSE](LICENSE). gc-recomp and Starlet are GPL-3.0 too. The
+GPL-3.0, see [LICENSE](LICENSE). gekko-recomp and Starlet are GPL-3.0 too. The
 function list from [Yasiki](https://github.com/Moddimation/Yasiki), the Luigi's
 Mansion decompilation, is CC0, and the Zstandard decoder is BSD. Details are in
 [THIRD_PARTY.md](THIRD_PARTY.md). Code translated from your disc stays the

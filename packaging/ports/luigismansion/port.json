@@ -11,7 +11,7 @@
     "porter": [
       "Producdevity"
     ],
-    "desc": "A native port of Luigi's Mansion: the game's code is translated from your own disc on the device and runs on gc-recomp and Starlet.",
+    "desc": "A native port of Luigi's Mansion: the game's code is translated from your own disc on the device and runs on gekko-recomp and Starlet.",
     "desc_md": null,
     "inst": "Copy your own disc image of Luigi's Mansion (USA, GLME01) as .iso, .gcm or .rvz to the luigismansion/gamefiles folder, next to the Luigis Mansion launcher in your ports folder. The first launch translates the game's code from the disc, which takes a few seconds.",
     "inst_md": null,
