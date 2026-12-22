@@ -36,6 +36,16 @@ Buttons are named by position, since handhelds print different labels on them.
 
 PortMaster's exit chord (usually Select + Start) quits and saves the memory card.
 
+The settings menu (Guide) has a Game tab:
+
+- **Right stick up**: aim the Poltergust down as on the GameCube, or up. This also turns the view
+  of the Game Boy Horror's look-around mode the same way, on both sticks.
+- **Flashlight button**: hold B to keep the flashlight off as on the GameCube, or press B to
+  switch it off and on.
+
+The game's own options offer a Sidestep control style, where the left stick moves Luigi without
+turning him.
+
 ## Notes
 
 - Requires OpenGL ES 3.1 and glibc 2.27 or newer.
