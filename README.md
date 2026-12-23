@@ -21,8 +21,8 @@ Playable on Allwinner H700 handhelds under muOS and KNULLI, and it has booted
 on ROCKNIX and on AmberELEC (R36S). Scripted runs get through Boolossus into
 Area 4 with saves made by the game. King Boo hasn't been reached yet.
 
-The game runs at 30 fps on the console. On an RG35XX-H the foyer runs at
-26-30 fps and the busiest 1F rooms drop to about 23.
+The game runs at 30 fps on the console. An RG35XX-H holds 30 fps in nearly
+every room, with short dips to about 25 in the busiest moments.
 
 ## Layout
 
